@@ -1,3 +1,2 @@
 Espacio para entregas de Gestión de Proyectos (Teoría)
-![](https://www.dropbox.com/s/83krfi6dq8e1h39/WhatsApp%20Image%202016-10-25%20at%2012.32.30.jpeg?dl=0)
-![](https://photos-6.dropbox.com/t/2/AADCZvblzzTafdOTQji9iWP0iSiP1P4wZPEeondW3C8a3Q/12/522509718/jpeg/32x32/1/_/1/2/WhatsApp%20Image%202016-10-25%20at%2012.32.30.jpeg/EPy8wpcEGBggAigC/dLUIKYlFW7nOBkrD__juFCwbTSDq5dNXJzR_cMH_g_E?size=1280x960&size_mode=3)
+.![](http://i.imgur.com/b7L7MwG.jpg)
