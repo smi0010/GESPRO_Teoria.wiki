@@ -1,6 +1,6 @@
 ***
 
-# # # Gestión ágil de proyectos
+# Gestión ágil de proyectos
 
 ![](http://i.imgur.com/JwoTI2R.png)
 
