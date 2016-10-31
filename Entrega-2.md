@@ -1,3 +1,11 @@
+# El nuevo escenario
+![](http://i.imgur.com/OI6D54K.png)
+
+***
+¿Cuales son las caracteristicas de contruccón de nuevos productos en el escenario de los 80?,
+Ciclo de vida secuencial.
+Division exspecializacion del trabajo.
+
 ***
 
 # Gestión ágil de proyectos
