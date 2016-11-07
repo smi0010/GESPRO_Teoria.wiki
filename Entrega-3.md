@@ -17,3 +17,25 @@ Retroalimentación:
 Este texto habla de forma general de como aplicar Scrum al desarrollo de software mediante la metodología ágil.
 
 ***
+
+De los artefactos presentes en el modelo ¿Cuáles de los siguientes son elementos?
+
+- Incremento 
+- Equipo
+- Sprint backlog
+- Revisión de sprint
+- SCrum manager
+- Pila de producto
+
+Sol: Incremento, Sprint backlog, Pila de producto
+
+***
+
+Enumera los valores que hacen posible crear campos de Scrum en la práctica.
+Sol:
+ 
+- Autonomía (empowerment) del equipo 
+- Respeto en el equipo 	
+- Responsabilidad y auto-disciplina 
+- Foco en la tarea 
+- Información transparencia y visibilidad 
