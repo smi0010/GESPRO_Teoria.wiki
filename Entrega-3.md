@@ -27,12 +27,12 @@ De los artefactos presentes en el modelo ¿Cuáles de los siguientes son element
 - Scrum manager
 - Pila de producto
 
-Sol: Incremento, Sprint backlog, Pila de producto
+Respuestas: Incremento, Sprint backlog, Pila de producto
 
 ***
 
 Enumera los valores que hacen posible crear campos de Scrum en la práctica.
-Sol:
+Respuestas:
  
 - Autonomía (empowerment) del equipo 
 - Respeto en el equipo 	
