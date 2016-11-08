@@ -29,6 +29,9 @@ De los artefactos presentes en el modelo ¿Cuáles de los siguientes son element
 
 Respuestas: Incremento, Sprint backlog, Pila de producto
 
+Retroalimentación:
+Los elementos Equipo, y Scrum Manager son respuestas incorrectas ya que pertenecen al grupo de roles, al igual que Revisión de Sprint que también se considera incorrecta debido a que pertenece al grupo de reuniones.
+
 ***
 
 Enumera los valores que hacen posible crear campos de Scrum en la práctica.
@@ -39,3 +42,6 @@ Respuestas:
 - Responsabilidad y auto-disciplina 
 - Foco en la tarea 
 - Información transparencia y visibilidad 
+
+Retroalimentación:
+Según este tema del Scrum podemos ver que los valores citados anteriormente son correctos debido a que son los puntos expuestos en el libro como referencia.
