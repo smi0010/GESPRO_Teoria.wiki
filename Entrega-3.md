@@ -24,7 +24,7 @@ De los artefactos presentes en el modelo ¿Cuáles de los siguientes son element
 - Equipo
 - Sprint backlog
 - Revisión de sprint
-- SCrum manager
+- Scrum manager
 - Pila de producto
 
 Sol: Incremento, Sprint backlog, Pila de producto
