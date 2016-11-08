@@ -15,6 +15,7 @@ Division exspecializacion del trabajo.
 ***
 
 Señale cual de las siguientes opciones son preferencias de la gestión ágil:
+
 1. Se prefiere el siguiento de un plan
 2. Colaboración con el cliente
 3. Documentación exahustiva
@@ -23,20 +24,19 @@ Señale cual de las siguientes opciones son preferencias de la gestión ágil:
 
 Verdaderas: 2, 5.
 Retroalimentación:
+
 1. Se prefiere la capacidad de respuesta al cambio sobre el seguimiento de un plan.
 3. Se prefiere el software que funciona a la documentación exhaustiva.
 4. Se prefiere a las personas y su interacción por encima de los procesos y las herramientas.
 
 ***
 
-Se basa en el principio ágil de desarrollo 1._______ e 2.______.
-Al período de trabajo para 3.______ un incremento de 4._______ se lo denomina “5._______”, y se recomiendan 6._______ entre una y 7._______ semanas, si bien pueden contemplarse casos de hasta 60 días.
+Se basa en el principio ágil de desarrollo iterativo e 1.______.
+Al período de trabajo para desarrollar un incremento de 2._______ se lo denomina “3._______”, y se recomiendan duraciones entre una y 4._______ semanas, si bien pueden contemplarse casos de hasta 60 días.
 
 Respuestas:
-1. iterativo
-2. incremental
-3. desarrollar
-4. producto
-5. sprint
-6. duraciones
-7. cuatro
+
+1. incremental
+2. producto
+3. sprint
+4. cuatro
