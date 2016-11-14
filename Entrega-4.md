@@ -18,5 +18,6 @@ Retroalimentación: La pregunta está relacionada con las diferentes formas en l
 
 En los desarrollos (1)_____ para la propia empresa, suele asumir este rol el (2)_________ o el responsable de marketing. En desarrollos para clientes externos: el responsable del proceso de adquisición del cliente.
 
-Respuesta: (1)internos, (2)product manager,
+Respuesta: (1)internos, (2)product manager
+
 Retroalimentación: La pregunta va sobre la persona que asume cierta responsabilidades acerca de diferentes aspectos del proyecto debido al rol que asume en el equipo.
