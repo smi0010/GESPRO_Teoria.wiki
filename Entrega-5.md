@@ -18,4 +18,5 @@ Respuesta:(1)documento,(2)herramienta
 Retroalimentación: El formato de la pila de producto es una de sus características fundamentales por lo que su conocimiento debe ser necesario.
 ***
 ¿Que se entiende por el incremento?
+
 Respuesta: Parte de producto realizada en un sprint, y potencialmente entregable: TERMINADA Y PROBADA
