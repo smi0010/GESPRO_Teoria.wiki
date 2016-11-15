@@ -21,4 +21,4 @@ Retroalimentación: El formato de la pila de producto es una de sus característ
 
 Respuesta: Parte de producto realizada en un sprint, y potencialmente entregable: TERMINADA Y PROBADA
 
-Retroalimentación:
+Retroalimentación:  El incremento es elemento en el que se basa el trabajo de un equipo scrum, ya que cada uno de ellos aproxima al equipo al cumplimento de sus objetivos.
