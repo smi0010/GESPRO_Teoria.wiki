@@ -11,12 +11,14 @@ Retroalimentación: La pila del producto es uno de los formatos de registro basi
 
 ***
 
-La pila del producto no es un (1)______ de requisitos, sino una (2)_________ de referencia para el equipo.
+La (1)_____ del producto no es un documento de requisitos, sino una herramienta  de referencia para el (2)_________.
 
-Respuesta:(1)documento,(2)herramienta
+Respuesta:(1)pila,(2)equipo
 
 Retroalimentación: El formato de la pila de producto es una de sus características fundamentales por lo que su conocimiento debe ser necesario.
 ***
-¿Que se entiende por el incremento?
+¿Que se entiende por el incremento en los elementos del Scrum?
 
 Respuesta: Parte de producto realizada en un sprint, y potencialmente entregable: TERMINADA Y PROBADA
+
+Retroalimentación:
