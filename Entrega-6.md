@@ -39,3 +39,5 @@ Sol:
 1.  sprint
 2.  4 horas  
 3.  incremento
+
+Retroalimentación: Esta reunión es importante debido a que es la última, dentro del sprint, que se hace con el propietario del producto y es donde mejor se ve si nos estamos ajustando a sus necesidades y espectativas.
