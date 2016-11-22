@@ -1,6 +1,10 @@
+# Scrum: Las reuniones
+
+![](http://i.imgur.com/rRuVEp1.png)
+
 ***
 
-Pregunta 1
+## Pregunta 1
 
 Explica brevemente las partes de las que consta una reunión de Scrum.
 
@@ -8,7 +12,7 @@ Sol: En la primera, que puede tener una duración de una a cuatro horas, se deci
 
 ***
 
-Pregunta 2
+## Pregunta 2
 
 Que tres cuestiones debe exponer cada miembro del equipo al inicio de la reunión.
 
@@ -17,14 +21,15 @@ algún impedimento para realizar su trabajo.
 
 ***
 
-Pregunta 3 
+## Pregunta 3 
 
 
 Reunión realizada al final del 1- _________ en la que, con una duración máxima de 2-__________, el equipo presenta al propietario del producto, clientes, usuarios, gestores… el 3- __________ construido en el sprint.
 
-Sol. 
-1-  sprint
-2-  4 horas  
-3-  incremento
+Sol.
+
+1.  sprint
+2.  4 horas  
+3.  incremento
 
 
