@@ -1,10 +1,13 @@
+![](http://i.imgur.com/Kc8G9vF.png)
+
 ***
 
 ## Pregunta 1 
 
-¿Cuales son los 3 fondos que considera Scrum Management con los que se puede edir el trabajo?
+¿Cuales son los 3 fondos que considera Scrum Management con los que se puede editar el trabajo?
 
 Solución:
+
 1. Desarrollo y gestión de la solución técnica
 2. Gestión de proyecto
 3. Gestión de la organización
@@ -31,6 +34,7 @@ Solución:
 Definir los siguientes términos: Tiempo real y tiempo ideal
 
 Solución:
+
 1. Tiempo real: tiempo total de trabajo, equivale a la jornada laboral.
 2. Tiempo ideal: Tiempo de trabajo en “condiciones ideales”, esto es: sin ninguna interrupción, pausa,distracción, o atención a tareas ajenas a la que se tiene asignada en el sprint.
 
@@ -41,6 +45,7 @@ Solución:
 ¿Para que mide el Scrum el trabajo pendiente?
 
 Solución:
+
 1. Estimar el esfuerzo y la duración prevista para completar el trabajo.
 2. Determinar el avance del proyecto, y en especial en cada sprint.
 
@@ -66,5 +71,6 @@ Solución: 1
 Explica brevemente las variantes de la estimación de póquer
 
 Solución:
+
 1. Natural: los participantes pueden estimar el esfuerzo con la cifra exacta que crean más adecuada.
 2. Fibonacci: las estimaciones solo se pueden realizar empleando números de la sucesión de Fibonacci.
