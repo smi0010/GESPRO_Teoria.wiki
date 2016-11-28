@@ -42,7 +42,7 @@ Solución:
 
 ¿A que pertenece el siguiente esquema?
 
-![](http://imgur.com/5EskcjJ)
+![](http://i.imgur.com/5EskcjJ.png)
 
 1. Gráfico burn-down de un sprint sobreestimado
 2. Gráfico burn-down de un sprint subestimado
