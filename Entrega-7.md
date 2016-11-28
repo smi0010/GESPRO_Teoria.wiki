@@ -28,15 +28,23 @@ Solución:
 
 ##Pregunta 3
 
+Definir los siguientes términos: Tiempo real y tiempo ideal
 
+Solución:
+1. Tiempo real: tiempo total de trabajo, equivale a la jornada laboral.
+2. Tiempo ideal: Tiempo de trabajo en “condiciones ideales”, esto es: sin ninguna interrupción, pausa,distracción, o atención a tareas ajenas a la que se tiene asignada en el sprint.
 
 ***
 
 ##Pregunta 4
 
+¿Para que mide el Scrum el trabajo pendiente?
 
+Solución:
+1. Estimar el esfuerzo y la duración prevista para completar el trabajo.
+2. Determinar el avance del proyecto, y en especial en cada sprint.
 
-
+***
 
 ##Pregunta 5
 
