@@ -1,22 +1,38 @@
 #Kanban
 
+![](http://i.imgur.com/I1wGgyu.png)
 
 ***
 
+##Pregunta 1:
 
+Kanban no es un 1.______ o marco de gestión, sino una 2._______ de señalización. No hay por tanto un formato cerrado de tarjetas o tableros kanban.
 
+Respuestas: 1. marco 2. herramienta
+
+Retroalimentación: es importante tener en cuenta que Kanban no es un modelo, es una herramienta.
 
 ***
-Pregunta 1:
-Kanban es un sistema de señalización para comunicar información 1______ y necesaria en la 2_______ o monitorización de un trabajo.
-Respuestas: 1- relativa 2- ejecución
 
-***
-Pregunta 2:
+##Pregunta 2:
+
 ¿Para que se emplea el parámetro wip cuando se usa kanban como herramienta de gestión de control?
+
 Respuesta: Para delimitar el numero de tareas o de historias que pueden estar de forma simultanea en el estado "en curso".
 
+Retroalimentación: Gracias al parámetro WIP podemos distribuir las tareas de tal forma que no se amontonen y obligando a los miembros del equipo a trabajar en varias cosas a la vez y así no perder la eficiencia, el ritmo ni el foco.
+
 ***
-Pregunta 3:
-¿Que se entiende por Kanban box?
-Respuesta: Es una práctica diseñada para responder a las dificultades frecuentes al gestionar tareas de varios proyectos en el mismo departamento de producción es una implementación Kanban diseñada en Scrum Manager.
+
+##Pregunta 3:
+
+¿Cuál de estas no es una fortaleza de Kanban?
+
+1. Gestión visual
+2. Información
+3. WIP
+4. Kanban box
+
+Respuestas: 1, 2
+
+Retroalimentación: WIP es una herramienta, no una fortaleza Y Kanban box  es una práctica para responder a dificultades de producción.
