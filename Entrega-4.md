@@ -15,6 +15,7 @@ Respuesta: UN equipo de trabajo es un grupo de personas que realiza un trabajo c
 
 Retroalimentación: La pregunta está relacionada con las diferentes formas en las que se puede organizar un grupo de personas para conseguir un objetivo común.
 ***
+AGAZOR
 
 En los desarrollos (1)_____ para la propia empresa, suele asumir este rol el (2)_________ o el responsable de marketing. En desarrollos para clientes externos: el responsable del proceso de adquisición del cliente.
 
