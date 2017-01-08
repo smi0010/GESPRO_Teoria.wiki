@@ -8,7 +8,7 @@
 
 Kanban no es un 1.______ o marco de gestión, sino una 2._______ de señalización. No hay por tanto un formato cerrado de tarjetas o tableros kanban.
 
-Respuestas: 1. marco 2. herramienta
+Respuestas: 1. modelo 2. herramienta
 
 Retroalimentación: es importante tener en cuenta que Kanban no es un modelo, es una herramienta.
 
@@ -33,6 +33,6 @@ Retroalimentación: Gracias al parámetro WIP podemos distribuir las tareas de t
 3. WIP
 4. Kanban box
 
-Respuestas: 1, 2
+Respuestas: 3, 4
 
-Retroalimentación: WIP es una herramienta, no una fortaleza Y Kanban box  es una práctica para responder a dificultades de producción.
+Retroalimentación: WIP es una herramienta, no una fortaleza Y Kanban box es una práctica para responder a dificultades de producción.
